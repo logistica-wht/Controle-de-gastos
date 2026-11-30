@@ -1,19 +1,16 @@
 {
-  "name": "FINANCE AI – Gestão financeira familiar",
-  "short_name": "FINANCE AI",
-  "description": "Controle de gastos, parcelas e metas da família, com importação de extratos e dicas inteligentes.",
+  "name": "Caixa Familiar",
+  "short_name": "Caixa",
+  "description": "Controle de gastos da família: renda, despesas, cartão, metas e avisos.",
   "lang": "pt-BR",
-  "start_url": "./",
+  "start_url": "./index.html",
   "scope": "./",
-  "id": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#07182b",
-  "theme_color": "#07182b",
-  "categories": ["finance", "productivity"],
+  "orientation": "portrait",
+  "background_color": "#F6F2EA",
+  "theme_color": "#1B2B25",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
   ]
 }
